@@ -1,0 +1,327 @@
+player_id,nombre,equipo,minutos
+20200016,Gustavo Ayón,Real Madrid,663.8833333333333
+20200150,Xabi Oroz,Delteco GBC,15.283333333333335
+20200191,Jonathan Barreiro,Tecnyconta Zaragoza,583.85
+20200243,Ferran Bassas,Iberostar Tenerife,645.6166666666667
+20200246,Álex Barrera,San Pablo Burgos,259.4666666666667
+20200247,Albert Ventura,Divina Seguros Joventut,792.3833333333333
+20200249,Lucas Nogueira,Montakit Fuenlabrada,101.83333333333333
+20200274,Rafa Luz,MoraBanc Andorra,623.0
+20200277,Augusto Lima,San Pablo Burgos,370.51666666666665
+20200279,Pepe Pozas,Monbus Obradoiro,478.2833333333333
+20200282,Álvaro Muñoz,BAXI Manresa,632.8166666666667
+20200293,Chema González,Montakit Fuenlabrada,412.15
+20200294,Marko Todorovic,Divina Seguros Joventut,852.6666666666666
+20200296,Víctor Arteaga,Movistar Estudiantes,373.46666666666664
+20200355,Felipe Reyes,Real Madrid,415.31666666666666
+20200366,Ricardo Úriz,Cafés Candelas Breogán,103.16666666666666
+20200437,Rafa Martínez,Valencia Basket Club,256.76666666666665
+20200452,Sergi Vidal,Cafés Candelas Breogán,599.7
+20200483,Albert Oliver,Herbalife Gran Canaria,498.9166666666667
+20200613,Fernando San Emeterio,Valencia Basket Club,573.15
+20200648,Fran Vázquez,Tecnyconta Zaragoza,615.3666666666667
+20200836,Pau Ribas,Barça Lassa,599.5333333333333
+20201540,Rudy Fernández,Real Madrid,677.9833333333333
+20201595,Nacho Martín,Tecnyconta Zaragoza,726.2
+20201597,Albert Sàbat,Monbus Obradoiro,736.1
+20201634,Fede Van Lacke,Delteco GBC,526.35
+20201675,Marko Popovic,Montakit Fuenlabrada,464.75
+20201688,Salva Arco,Cafés Candelas Breogán,321.7166666666667
+20201700,Alberto Corbacho,Delteco GBC,459.55
+20201760,Marcelinho Huertas,Kirolbet Baskonia,668.0833333333334
+20201767,Carlos Suárez,Unicaja,454.4166666666667
+20201774,Sergio Llull,Real Madrid,733.6
+20201800,Rodrigo San Miguel,Iberostar Tenerife,761.7333333333333
+20201815,David Navarro,Monbus Obradoiro,400.65
+20201838,Fotios Lampropoulos,Movistar Estudiantes,101.9
+20201866,Henk Norel,Cafés Candelas Breogán,1.65
+20201869,Álex Urtasun,UCAM Murcia CB,314.7166666666667
+20201872,Javier Vega,San Pablo Burgos,436.8666666666667
+20201901,Víctor Claver,Barça Lassa,900.1833333333333
+20201904,Javi Beirán,Iberostar Tenerife,836.4166666666666
+20201910,Daniel Clark,Montakit Fuenlabrada,527.9333333333333
+20201916,Kostas Vasileiadis,Monbus Obradoiro,713.2166666666667
+20201981,Blagota Sekulic,Delteco GBC,734.6833333333334
+20202049,Nik Caner-Medley,Movistar Estudiantes,904.5
+20202070,Omar Cook,Movistar Estudiantes,1058.0666666666666
+20202076,Álex Llorca,Montakit Fuenlabrada,323.81666666666666
+20202093,Renaldas Seibutis,Tecnyconta Zaragoza,953.15
+20202105,Brad Oleson,UCAM Murcia CB,604.5166666666667
+20202115,Jaycee Carroll,Real Madrid,600.9333333333333
+20202155,Eulis Báez,Herbalife Gran Canaria,556.7166666666667
+20202164,Pierre Oriola,Barça Lassa,841.3
+20202172,Ante Tomic,Barça Lassa,727.5
+20203590,Xavi Rabaseda,Herbalife Gran Canaria,655.05
+20203675,Pere Tomàs,BAXI Manresa,786.9666666666667
+20203770,Jayson Granger,Kirolbet Baskonia,256.1333333333333
+20203810,Nacho Llovet,Monbus Obradoiro,878.35
+20203826,Dani Pérez,Delteco GBC,849.1166666666667
+20203834,David Jelínek,MoraBanc Andorra,588.4666666666667
+20203835,Christian Eyenga,Montakit Fuenlabrada,794.8666666666667
+20203882,Joan Sastre,Valencia Basket Club,524.1166666666667
+20203945,Álex López,San Pablo Burgos,559.0166666666667
+20203955,Tornike Shengelia,Kirolbet Baskonia,575.7
+20204053,Tomás Bellas,Montakit Fuenlabrada,675.5
+20204097,Thomas Heurtel,Barça Lassa,892.8
+20204105,Justin Doellman,BAXI Manresa,140.48333333333332
+20204111,Sam Van Rossom,Valencia Basket Club,848.1833333333333
+20204124,Jaime Fernández,Unicaja,725.9166666666666
+20204126,Marcus Eriksson,Herbalife Gran Canaria,564.6166666666667
+20204130,Fabio Santana,Tecnyconta Zaragoza,240.45000000000002
+20204142,Ondrej Balvin,Herbalife Gran Canaria,503.8
+20204145,Beqa Burjanadze,Delteco GBC,808.7
+20204156,Dani Díez,Unicaja,466.3333333333333
+20204158,Guillem Vives,Valencia Basket Club,651.7833333333333
+20208873,Christian Díaz,Cafés Candelas Breogán,409.85
+20209098,Oriol Paulí,Herbalife Gran Canaria,490.3666666666667
+20209101,Nick Spires,Monbus Obradoiro,344.15
+20209138,Sebas Saiz,Iberostar Tenerife,370.18333333333334
+20209139,Edgar Vicedo,Movistar Estudiantes,418.5333333333333
+20209226,Alberto Díaz,Unicaja,374.48333333333335
+20209240,Petit Niang,Iberostar Tenerife,246.73333333333335
+20209407,Edy Tavares,Real Madrid,822.85
+20209470,Lluís Costa,Monbus Obradoiro,7.0
+20209525,Nico Richotti,Iberostar Tenerife,240.53333333333333
+20209835,Janari Joesaar,Iberostar Tenerife,72.35
+20209836,Adam Hanga,Barça Lassa,768.2833333333333
+20209842,E. J. Rowland,Montakit Fuenlabrada,338.6
+20209863,Latavious Williams,Tecnyconta Zaragoza,143.85
+20209864,Kyle Singler,Monbus Obradoiro,676.65
+20209873,Kevin Seraphin,Barça Lassa,361.3
+20209878,Oliver Stevic,MoraBanc Andorra,276.95
+20209887,Ognjen Kuzmic,Real Madrid,64.66666666666667
+20209890,Ilimane Diop,Kirolbet Baskonia,472.75
+20209919,Darío Brizuela,Movistar Estudiantes,713.75
+20209986,Rolands Smits,Barça Lassa,331.1333333333333
+20210012,Mouhamed Barro,Delteco GBC,328.23333333333335
+20210088,Alberto Abalde,Valencia Basket Club,569.2833333333333
+20210092,José Ignacio Nogués,Divina Seguros Joventut,183.56666666666666
+20210147,Aleix Font,Barça Lassa,6.1
+20210183,Victor Moreno,Montakit Fuenlabrada,0.0
+20210224,Fabien Causeur,Real Madrid,611.0833333333334
+20210230,Ryan Toolson,BAXI Manresa,802.9166666666666
+20210232,Kyle Kuric,Barça Lassa,777.2
+20210238,Corey Fisher,BAXI Manresa,305.7
+20210246,Kim Tillie,Herbalife Gran Canaria,630.75
+20210254,Bojan Dubljevic,Valencia Basket Club,855.1333333333333
+20210263,Ian O´Leary,Montakit Fuenlabrada,574.2166666666667
+20210267,Damjan Rudez,UCAM Murcia CB,401.40000000000003
+20210271,Alex Renfroe,BAXI Manresa,325.3833333333333
+20210278,Moussa Diagne,MoraBanc Andorra,629.45
+20210357,Carlos Alocén,Tecnyconta Zaragoza,582.3833333333333
+20210392,Josep Puerto,Valencia Basket Club,3.8
+20210404,Dejan Todorovic,UCAM Murcia CB,9.65
+20210412,Tarence Kinsey,Cafés Candelas Breogán,124.58333333333333
+20210497,Marc Garcia,Montakit Fuenlabrada,401.1
+20210498,Ludde Hakanson,Movistar Estudiantes,478.55
+20210586,Romaric Belemene,Cafés Candelas Breogán,223.95
+20210647,Goran Huskic,San Pablo Burgos,761.1666666666666
+20210659,Giorgi Shermadini,Unicaja,682.3333333333334
+20210670,John Shurna,MoraBanc Andorra,788.0166666666667
+20210685,Sergi García,BAXI Manresa,148.5
+20210685,Sergi García,Valencia Basket Club,108.98333333333333
+20210707,Rubén Guerrero,Unicaja,14.066666666666666
+20210815,Guillem Jou,BAXI Manresa,225.81666666666666
+20210823,Terrence Bieshaar,Divina Seguros Joventut,5.466666666666667
+20210827,Samuel Rodríguez,Iberostar Tenerife,0.6666666666666666
+20210828,Emir Sulejmanovic,Cafés Candelas Breogán,520.1166666666667
+20210830,Tadas Sedekerskis,Kirolbet Baskonia,68.63333333333333
+20210914,Emanuel Cate,UCAM Murcia CB,512.85
+20210918,Santi Yusta,Real Madrid,317.1
+20210941,Viny Okouo,Unicaja,28.016666666666666
+20210993,Ion Galarza,Valencia Basket Club,0.08333333333333333
+20211042,Marc Martí,Tecnyconta Zaragoza,137.21666666666667
+20211129,Jaime Pradilla,Tecnyconta Zaragoza,30.366666666666667
+20211133,Vit Krejci,Tecnyconta Zaragoza,2.7666666666666666
+20211263,Nemanja Radovic,Tecnyconta Zaragoza,806.9833333333333
+20211282,Guillem Colom,MoraBanc Andorra,53.63333333333333
+20211297,Adam Waczynski,Unicaja,590.3833333333333
+20211303,Luke Harangody,Divina Seguros Joventut,803.8166666666667
+20211304,Sadiel Rojas,UCAM Murcia CB,700.15
+20211316,Will Thomas,Valencia Basket Club,978.1833333333333
+20211318,Colton Iverson,Iberostar Tenerife,804.25
+20211323,Goran Suton,Movistar Estudiantes,322.65
+20211327,Clevin Hannah,Herbalife Gran Canaria,594.75
+20211331,Facu Campazzo,Real Madrid,978.4166666666666
+20211350,Davin White,Iberostar Tenerife,282.85
+20211439,Hugo Bartolomé,MoraBanc Andorra,0.0
+20211451,Nenad Dimitrijevic,Divina Seguros Joventut,485.6333333333333
+20211471,Alberto Cabrera,Iberostar Tenerife,0.0
+20211532,Víctor Aguilar,San Pablo Burgos,2.0166666666666666
+20211597,Sasu Salin,Unicaja,727.3833333333333
+20211607,Anzejs Pasecniks,Herbalife Gran Canaria,371.3833333333333
+20211609,Dino Radoncic,San Pablo Burgos,196.6
+20211609,Dino Radoncic,UCAM Murcia CB,309.23333333333335
+20211614,Jeff Taylor,Real Madrid,596.9
+20211615,Trey Thompkins,Real Madrid,565.6166666666667
+20211617,Kevin Pangos,Barça Lassa,847.5166666666667
+20211622,Jaka Blazic,Barça Lassa,376.7166666666667
+20211625,Tim Abromaitis,Iberostar Tenerife,906.0
+20211641,Vitor Benite,San Pablo Burgos,470.43333333333334
+20211643,Artem Pustovyi,Barça Lassa,217.4
+20211645,Alec Brown,Cafés Candelas Breogán,737.1166666666667
+20211651,LaDontae Henton,MoraBanc Andorra,10.75
+20211660,Xabi López-Arostegui,Divina Seguros Joventut,659.7666666666667
+20211754,Pep Busquets,Divina Seguros Joventut,1.35
+20211841,Osas Ehigiator,Montakit Fuenlabrada,14.916666666666666
+20211887,Arturs Kurucs,Kirolbet Baskonia,0.8333333333333334
+20211935,Javier López,Herbalife Gran Canaria,0.25
+20211940,Antoine Diot,Valencia Basket Club,160.78333333333333
+20211945,Viacheslav Kravtsov,Montakit Fuenlabrada,476.7833333333333
+20211945,Viacheslav Kravtsov,San Pablo Burgos,211.66666666666666
+20211947,Nico Laprovittola,Divina Seguros Joventut,1098.6166666666668
+20212174,Usman Garuba,Real Madrid,17.083333333333336
+20212177,Jerome Jordan,Cafés Candelas Breogán,311.8
+20212177,Jerome Jordan,MoraBanc Andorra,268.5
+20212185,Gaizka Maiza,Delteco GBC,96.11666666666666
+20212188,Johannes Voigtmann,Kirolbet Baskonia,792.9666666666667
+20212189,Aaron Doornekamp,Valencia Basket Club,717.9833333333333
+20212190,Andrew Albicy,MoraBanc Andorra,830.6166666666667
+20212195,Anthony Randolph,Real Madrid,691.25
+20212204,Aleksandar Cvetkovic,Cafés Candelas Breogán,730.5
+20212214,Tomasz Gielo,Iberostar Tenerife,12.283333333333333
+20212216,Ovie Soko,UCAM Murcia CB,775.1833333333333
+20212220,Shayne Whittington,MoraBanc Andorra,172.98333333333335
+20212220,Shayne Whittington,Movistar Estudiantes,598.4666666666667
+20212226,Marcos Delía,Divina Seguros Joventut,277.56666666666666
+20212226,Marcos Delía,UCAM Murcia CB,250.28333333333333
+20212227,David Walker,MoraBanc Andorra,321.06666666666666
+20212230,Paco Cruz,Montakit Fuenlabrada,851.6833333333333
+20212233,Bo McCalebb,Tecnyconta Zaragoza,811.1333333333333
+20212243,Olek Balcerowski,Herbalife Gran Canaria,35.78333333333334
+20212244,Jordan Sakho,BAXI Manresa,411.26666666666665
+20212249,Brais Losada,Monbus Obradoiro,0.0
+20212250,Adams Sola,Movistar Estudiantes,87.33333333333333
+20212252,Alex Tamayo,Movistar Estudiantes,2.2666666666666666
+20212265,Joel Parra,Divina Seguros Joventut,19.766666666666666
+20212270,Jacob Round,Montakit Fuenlabrada,1.5166666666666666
+20212276,Josh Akognon,Montakit Fuenlabrada,62.5
+20212280,Luka Rupnik,Montakit Fuenlabrada,451.1666666666667
+20212289,Kevin Tumba,UCAM Murcia CB,315.98333333333335
+20212302,Ander Urdiain,Tecnyconta Zaragoza,2.8
+20212319,Sani Campara,MoraBanc Andorra,2.05
+20212339,David Orrit,BAXI Manresa,21.03333333333333
+20212357,Melwin Pantzar,Real Madrid,34.36666666666667
+20212370,Morgan Stilma,Unicaja,25.616666666666667
+20212399,Mike Tobey,Valencia Basket Club,560.8166666666666
+20212405,Njegos Sikiras,Montakit Fuenlabrada,0.0
+20212409,Dragan Milosavljevic,Unicaja,787.4333333333333
+20212410,Ray McCallum,Cafés Candelas Breogán,229.18333333333334
+20212411,Luke Fischer,Herbalife Gran Canaria,90.9
+20212415,Lucio Redivo,Cafés Candelas Breogán,767.3833333333333
+20212416,Vincent Poirier,Kirolbet Baskonia,769.6166666666667
+20212417,Martins Laksa,Monbus Obradoiro,8.5
+20212420,Dagoberto Peña ,Movistar Estudiantes,22.516666666666666
+20212423,Simon Birgander,Divina Seguros Joventut,242.15
+20212426,Charlon Kloof,UCAM Murcia CB,542.5333333333333
+20212427,Luca Vildoza,Kirolbet Baskonia,823.6333333333333
+20212429,Marko Lukovic,BAXI Manresa,67.26666666666667
+20212430,Matt Thomas,Valencia Basket Club,590.25
+20212439,Nikola Dragovic,BAXI Manresa,288.21666666666664
+20212441,Miquel Salvó,Delteco GBC,556.9333333333334
+20212444,Benjamin Simons,Monbus Obradoiro,538.2166666666667
+20212448,Deon Thompson,San Pablo Burgos,404.0833333333333
+20212450,Nobel Boungou-Colo,Divina Seguros Joventut,273.81666666666666
+20212454,Lazar Mutic,UCAM Murcia CB,0.0
+20212455,Pato Garino,Kirolbet Baskonia,473.8833333333333
+20212458,Matt Janning,Kirolbet Baskonia,474.55
+20212461,Tryggvi Hlinason,Monbus Obradoiro,429.75
+20212464,Mads Bonde Sturup,Iberostar Tenerife,5.3500000000000005
+20212474,Arturs Zagars,Divina Seguros Joventut,3.3499999999999996
+20212476,Miguel González,Kirolbet Baskonia,71.65
+20212477,Andryi Grytsak,Movistar Estudiantes,12.2
+20212478,Mikel Sanz,Delteco GBC,0.0
+20212479,Xabier Beraza,Delteco GBC,8.333333333333334
+20212648,Nico Brussino,Iberostar Tenerife,559.2333333333333
+20212707,Robert Valge,San Pablo Burgos,6.266666666666667
+20212720,Emil Stoilov,Movistar Estudiantes,0.0
+20212736,Nacho Varela,Movistar Estudiantes,3.35
+20212773,Volodymyr Gerun,Cafés Candelas Breogán,823.3
+20212802,Alberto Alonso,San Pablo Burgos,0.13333333333333333
+20212871,Dovydas Giedraitis,Movistar Estudiantes,2.6666666666666665
+20212883,Pablo Sánchez,Unicaja,2.283333333333333
+20212884,Lucas Muñoz,Unicaja,0.05
+20212905,Khalifa Diop,Herbalife Gran Canaria,0.0
+20212936,Askia Booker,UCAM Murcia CB,750.05
+20212939,Vlatko Cancar,San Pablo Burgos,779.5666666666667
+20212941,Dylan Ennis,MoraBanc Andorra,826.0666666666666
+20212946,Andreas Obst,Monbus Obradoiro,533.7833333333333
+20212947,Ognjen Jaramaz,San Pablo Burgos,244.13333333333333
+20212948,Zoltán Perl,Movistar Estudiantes,68.66666666666667
+20212949,Kyle Wiltjer,Unicaja,705.1333333333333
+20212950,Johnny Berhanemeskel,Tecnyconta Zaragoza,651.35
+20212951,Nikola Jankovic,Movistar Estudiantes,270.6333333333333
+20212952,Gabriel Deck,Real Madrid,589.6166666666667
+20212953,Branden Frazier,San Pablo Burgos,672.8666666666667
+20212954,Klemen Prepelic,Real Madrid,244.33333333333334
+20212955,Michele Vitali,MoraBanc Andorra,688.4333333333334
+20212956,Brian Roberts,Unicaja,823.6
+20212957,Maxime de Zeeuw,Monbus Obradoiro,250.78333333333333
+20212959,Thad McFadden,Divina Seguros Joventut,264.9666666666667
+20212959,Thad McFadden,Iberostar Tenerife,325.81666666666666
+20212960,Chris Singleton,Barça Lassa,978.0333333333333
+20212961,Shavon Shields,Kirolbet Baskonia,850.2833333333333
+20212962,Johan Löfberg,Cafés Candelas Breogán,582.1
+20212963,Garrett Nevels,Delteco GBC,886.9333333333334
+20212964,Reggie Upshaw,MoraBanc Andorra,573.8333333333334
+20212965,Shawn Dawson,Divina Seguros Joventut,417.75
+20212966,Stan Okoye,Tecnyconta Zaragoza,965.1666666666666
+20212967,Conor Morgan,Divina Seguros Joventut,598.8833333333333
+20212968,DJ Strawberry,Herbalife Gran Canaria,794.3666666666667
+20212969,Mathias Lessort,Unicaja,727.8166666666667
+20212970,Talib Zanna,Montakit Fuenlabrada,132.2
+20212971,Vladimir Brodziansky,Monbus Obradoiro,810.65
+20212972,Bruno Fitipaldo,San Pablo Burgos,802.9666666666667
+20212973,Dakota Mathias,Divina Seguros Joventut,243.48333333333335
+20212974,Chris Evans,Herbalife Gran Canaria,203.78333333333333
+20212975,Lucca Staiger,Iberostar Tenerife,471.21666666666664
+20212976,Javier Justiz,Tecnyconta Zaragoza,596.9666666666667
+20212977,Gian Clavell,Movistar Estudiantes,743.5666666666666
+20212978,Kendall Stephens,Monbus Obradoiro,43.91666666666667
+20212979,Jorge Gutiérrez,Delteco GBC,286.7833333333333
+20212980,Ajdin Penava,Kirolbet Baskonia,16.21666666666667
+20212981,Siim-Sander Vene,BAXI Manresa,113.96666666666667
+20212981,Siim-Sander Vene,Herbalife Gran Canaria,237.4
+20212981,Siim-Sander Vene,Montakit Fuenlabrada,20.566666666666666
+20212983,Milton Doyle,UCAM Murcia CB,796.8333333333334
+20212984,Darrun Hilliard,Kirolbet Baskonia,704.0166666666667
+20212985,Vyacheslav Bobrov,Delteco GBC,676.65
+20212986,Cady Lalanne,BAXI Manresa,727.5833333333334
+20212990,David Efambé,BAXI Manresa,0.31666666666666665
+20212992,Pau Treviño,BAXI Manresa,0.31666666666666665
+20213000,Iffe Lundberg,BAXI Manresa,829.9666666666667
+20213001,Edu Durán,UCAM Murcia CB,20.7
+20213002,Louis Labeyrie,Valencia Basket Club,600.7
+20213010,Jokubas Gintvainis,BAXI Manresa,160.96666666666667
+20213014,Paco del Águila,BAXI Manresa,73.25
+20213018,Rodijs Macoha,Montakit Fuenlabrada,0.0
+20213021,Alejandro Rivas,Valencia Basket Club,0.0
+20213024,Duda Sanadze,Delteco GBC,71.53333333333333
+20213025,Pierre A. Gillet,Iberostar Tenerife,408.76666666666665
+20213027,Alessandro Gentile,Movistar Estudiantes,552.8666666666667
+20213229,Elijah Millsap,Cafés Candelas Breogán,174.53333333333333
+20213230,Yankuba Sima,BAXI Manresa,182.36666666666667
+20213231,Josh Maggette,Herbalife Gran Canaria,58.45
+20213232,Maurice Kemp,Montakit Fuenlabrada,298.9
+20213233,Tadija Dragicevic,Cafés Candelas Breogán,105.31666666666666
+20213234,Ryan Boatright,Unicaja,113.88333333333334
+20213235,Tomislav Zubcic,BAXI Manresa,511.55
+20213236,Luka Mitrovic,UCAM Murcia CB,273.81666666666666
+20213237,Paul Zipser,San Pablo Burgos,279.8666666666667
+20213238,Jalen Jones,Kirolbet Baskonia,181.05
+20213239,Dominique Sutton,San Pablo Burgos,342.3666666666667
+20213240,Erik Murphy,BAXI Manresa,228.28333333333333
+30000001,Matic Rebec,Delteco GBC,289.7
+30000002,Nick Zeisloft,Delteco GBC,280.1
+30000003,Cory Jefferson,Herbalife Gran Canaria,12.166666666666666
+30000004,Jacob Wiley,Herbalife Gran Canaria,362.8333333333333
+30000005,Vinicius Da Silva,Divina Seguros Joventut,0.0
+30000007,Landing Sané,MoraBanc Andorra,146.18333333333334
+30000010,Manu Lecomte,UCAM Murcia CB,154.33333333333334
+30000011,Daniel Ochefu,Cafés Candelas Breogán,44.083333333333336
+30000012,Junior Etou,Movistar Estudiantes,89.05
+30000013,Sergi Quintela,Cafés Candelas Breogán,39.95
+30000014,Kyle Hunt,UCAM Murcia CB,117.76666666666667
+30000015,Dani García,BAXI Manresa,40.06666666666667
+30000016,Tomas Pavelka,Valencia Basket Club,0.0
+30001914,Nikola Radicevic,Herbalife Gran Canaria,162.71666666666667

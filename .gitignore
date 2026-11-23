@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+# Jugada a jugada y boxscores en bruto: no se publican (solo los stints derivados)
+data/raw/
+logs/

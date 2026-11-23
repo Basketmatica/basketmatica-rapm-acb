@@ -1,0 +1,100 @@
+{
+  "semilla": 2026,
+  "ventana": [
+    "2023_24",
+    "2024_25",
+    "2025_26"
+  ],
+  "min_pos_ranking": 1500,
+  "cobertura": {
+    "2016_17": {
+      "partidos": 295,
+      "validos": 244,
+      "pct": 82.7
+    },
+    "2017_18": {
+      "partidos": 327,
+      "validos": 245,
+      "pct": 74.9
+    },
+    "2018_19": {
+      "partidos": 325,
+      "validos": 281,
+      "pct": 86.5
+    },
+    "2019_20": {
+      "partidos": 235,
+      "validos": 190,
+      "pct": 80.9
+    },
+    "2020_21": {
+      "partidos": 342,
+      "validos": 335,
+      "pct": 98.0
+    },
+    "2021_22": {
+      "partidos": 306,
+      "validos": 299,
+      "pct": 97.7
+    },
+    "2022_23": {
+      "partidos": 306,
+      "validos": 294,
+      "pct": 96.1
+    },
+    "2023_24": {
+      "partidos": 306,
+      "validos": 303,
+      "pct": 99.0
+    },
+    "2024_25": {
+      "partidos": 306,
+      "validos": 266,
+      "pct": 86.9
+    },
+    "2025_26": {
+      "partidos": 306,
+      "validos": 306,
+      "pct": 100.0
+    }
+  },
+  "modelo": {
+    "lambda": 3000.0,
+    "ventaja_local": 2.4766087386165414,
+    "intercepto": 110.2509077424917,
+    "stints": 28936,
+    "partidos": 875,
+    "jugadores": 590
+  },
+  "ranking": {
+    "jugadores": 160,
+    "sd_rapm": 2.174178981986597,
+    "anchura_media_ic90": 4.376031125634627,
+    "corr_rapm_pm_bruto": 0.8692082931930727,
+    "corr_rapm_on_off": 0.7627153936467717
+  },
+  "validacion": {
+    "temporadas_prueba": [
+      "2019_20",
+      "2020_21",
+      "2021_22",
+      "2022_23",
+      "2023_24",
+      "2024_25",
+      "2025_26"
+    ],
+    "partidos_prueba": 1993,
+    "r2": {
+      "rapm": 0.0045591293230430666,
+      "apm": 0.0014457127619493368,
+      "pm_bruto": 0.0026232341474761544,
+      "on_off": 0.0002603503760271872
+    },
+    "rapm_menos_pm_bruto": {
+      "rapm_menos_este": 0.0019358951755669121,
+      "dif_ic90_bajo": 0.0013627571079238942,
+      "dif_ic90_alto": 0.002543655283617386
+    },
+    "stints_con_jugador_nuevo_%": 94.45474835748641
+  }
+}
